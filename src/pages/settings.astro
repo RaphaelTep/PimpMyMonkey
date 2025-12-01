@@ -1,0 +1,24 @@
+---
+import Welcome from '../components/Welcome.astro';
+import Layout from '../layouts/Layout.astro';
+
+import "../styles/global.css";
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+
+<Layout>
+	<section class="relative bg-cover bg-center h-screen bg-[url(https://img.freepik.com/premium-vector/banana-pattern-wallpaper_17937-2.jpg)]">
+		<div class="absolute inset-0 opacity-50 bg-gradient-to-r from-yellow-200 to-amber-400"></div>
+
+		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-center">
+			<div class="text-white drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]">
+				<h2>Pseudonyme</h2>
+				<input class="border-white border-4 rounded-2xl" />
+				<h2>Volume du son</h2>
+				<input type="range" class="border-white border-4 rounded-2xl" />
+			</div>
+		</div>
+	</section>
+</Layout>
